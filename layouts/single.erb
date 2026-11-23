@@ -1,9 +1,6 @@
 <%= render_partial "header" %>
 <main>
   <article class="content">
-    <% if @page[:date] %>
-    <p><a href="/post/">&larr; Archives</a></p>
-    <% end %>
     <header>
       <% if @page[:date] %>
       <p><%= @page[:date].strftime("%Y.%m.%d") %></p>
