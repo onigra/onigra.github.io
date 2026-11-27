@@ -1,5 +1,5 @@
 ---
-title: "MacBookのキーボードを掃除したい2026"
+title: "MacBookのキーボードを掃除するためにキーボードを無効にしたい2026"
 slug: "keyboard-souji-surukun"
 date: "2026-11-28T00:00:00+09:00"
 ---
