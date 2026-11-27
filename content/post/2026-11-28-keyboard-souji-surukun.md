@@ -23,3 +23,4 @@ https://github.com/onigra/keyboard-souji-surukun
 - 試しにキーボード無効にした時に、戻す方法がなくなって何度か再起動するなどした
 - 最初はシェルスクリプトで作って、無効にしたらcliが実行できなくなって、やっぱり再起動した
 - 他にもオンオフするGUIとか作ったりしたんだけど、KeyboardCleanToolほどいい感じにならなくて、結局karabiner-ElementsのオンオフUIを頼る形が一番シンプルだと判断してこれに落ち着いた。
+- 結論、KeyboardCleanToolはよくできてる
